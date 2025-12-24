@@ -28,6 +28,7 @@ export function ExpenseSummary({ monthlySpending, totalSpent }) {
     "Dec",
   ];
 
+  //This converts raw month strings into readable labels like “Jan”, “Feb”, etc., and pairs them with the total amount.
   const chartData =
     monthlySpending?.map((item) => {
       const date = new Date(item.month);
@@ -36,6 +37,7 @@ export function ExpenseSummary({ monthlySpending, totalSpent }) {
         amount: item.total,
       };
     }) || [];
+    
 
   // Get current year
   const currentYear = new Date().getFullYear();

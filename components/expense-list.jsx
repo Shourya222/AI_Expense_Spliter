@@ -60,7 +60,7 @@ export function ExpenseList({
     // Use basic JavaScript confirm
     const confirmed = window.confirm(
       "Are you sure you want to delete this expense? This action cannot be undone."
-    );
+    ); 
 
     if (!confirmed) return;
 
